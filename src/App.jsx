@@ -7,12 +7,10 @@ import Car from './component/Car'
 function App() {
 
   return (
-    <div className='w-full'>
     <ParkLotProvider>
       <CarAdder />
       <Car/>
     </ParkLotProvider>
-    </div>
   )
 }
 

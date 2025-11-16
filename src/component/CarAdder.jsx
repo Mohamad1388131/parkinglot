@@ -4,6 +4,10 @@ import { ParkLotContext } from "../contexts";
 export default function CarAdder() {
   const { addCars } = useContext(ParkLotContext);
   const [licencePlate, setLicencePlate] = useState("");
+  function addingCarLicensePlate(text){
+    addCars(text)
+    setLicencePlate("")
+  }
   return (
     <div className="w-full flex justify-around items-center h-16 bg-red-200">
       <input
@@ -18,10 +22,7 @@ export default function CarAdder() {
       />
       <button
         className="text-white bg-red-600 p-1 cursor-pointer shadow shadow-black hover:bg-red-200 hover:text-black linear duration-150 ease-in hover:shadow-none"
-        onClick={() => {
-          addCars(licencePlate);
-          setLicencePlate("");
-        }}
+        onClick={() => addingCarLicensePlate(licencePlate)}
       >
         Add car
       </button>
