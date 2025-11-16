@@ -1,5 +1,5 @@
-import { createContext, useEffect, useState } from "react";
-
+import { createContext, useEffect, useState } from "react"
+import {nanoid} from "nanoid"
 export const ParkLotContext = createContext();
 
 export const ParkLotProvider = ({ children }) => {
@@ -12,10 +12,10 @@ export const ParkLotProvider = ({ children }) => {
   }, [cars]);
 
   const addCars = (text) => {
-    setCars((prev) => [
+    setCars(prev => [
       ...prev,
       {
-        id:text,
+        id: nanoid(),
         licencePlate: text,
         inParkinglot: true,
         enterTime: Date.now(),
