@@ -35,7 +35,7 @@ export const ParkLotProvider = ({ children }) => {
     setCars(prev=>prev.map(car => car.id === id?{...car,isPaid:true}:car))
   };
   return(
-    <ParkLotContext.Provider value={{cars,addCars,removeCar,carLeaving}}>
+    <ParkLotContext.Provider value={{cars,addCars,removeCar,carLeaving,costPaid}}>
     {children}
     </ParkLotContext.Provider>
   )
