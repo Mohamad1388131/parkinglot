@@ -8,7 +8,7 @@ function App() {
 
   return (
     <ParkLotProvider>
-      <CarAdder addCar={settingCar()}/>
+      <CarAdder />
       <Car/>
     </ParkLotProvider>
   )
