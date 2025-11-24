@@ -29,7 +29,7 @@ export const ParkLotProvider = ({ children }) => {
     setCars(prev => prev.filter(car=>car.id !== id))
   };
   const carLeaving = (id) =>{
-    setCars(prev=>prev.map(car => car.id === id?{...car,inParkinglot:flase,leaveTime:Date.now()}:car))
+    setCars(prev=>prev.map(car => car.id === id?{...car,inParkinglot:false,leaveTime:Date.now()}:car))
   };
   const costPaid = (id) =>{
     setCars(prev=>prev.map(car => car.id === id?{...car,isPaid:true}:car))
