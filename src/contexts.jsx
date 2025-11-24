@@ -4,7 +4,7 @@ export const ParkLotContext = createContext();
 
 export const ParkLotProvider = ({ children }) => {
   const [cars, setCars] = useState(() => {
-    const saved = localStorage.getItem("Car");
+    const saved = localStorage.getItem("cars");
     return saved ? JSON.parse(saved) : [];
   });
   useEffect(() => {
